@@ -2211,7 +2211,6 @@ dependencies = [
  "futures-util",
  "rpassword",
  "serde",
- "serde_json",
  "tokio",
  "zbus 6.6.0",
 ]
